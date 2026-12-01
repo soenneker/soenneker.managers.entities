@@ -51,7 +51,7 @@
         <PackageReference Include="Soenneker.Cosmos.Repository" Version="11.0.8554" />
         <PackageReference Include="Soenneker.Dtos.RequestDataOptions" Version="11.0.262" />
         <PackageReference Include="Soenneker.Dtos.Results.Paged" Version="11.0.76" />
-        <PackageReference Include="Soenneker.Managers.Base" Version="11.0.785" />
+        <PackageReference Include="Soenneker.Managers.Base" Version="11.0.786" />
     </ItemGroup>
     <ItemGroup>
         <PackageReference Include="Soenneker.Entities.Entity" Version="11.0.717" />
