@@ -54,6 +54,6 @@
         <PackageReference Include="Soenneker.Managers.Base" Version="11.0.808" />
     </ItemGroup>
     <ItemGroup>
-        <PackageReference Include="Soenneker.Entities.Entity" Version="11.0.718" />
+        <PackageReference Include="Soenneker.Entities.Entity" Version="11.0.719" />
     </ItemGroup>
 </Project>
