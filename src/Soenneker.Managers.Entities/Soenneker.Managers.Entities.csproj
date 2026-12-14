@@ -48,12 +48,12 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Cosmos.Repository" Version="11.0.8629" />
-        <PackageReference Include="Soenneker.Dtos.RequestDataOptions" Version="11.0.273" />
+        <PackageReference Include="Soenneker.Cosmos.Repository" Version="11.0.8632" />
+        <PackageReference Include="Soenneker.Dtos.RequestDataOptions" Version="11.0.276" />
         <PackageReference Include="Soenneker.Dtos.Results.Paged" Version="11.0.80" />
-        <PackageReference Include="Soenneker.Managers.Base" Version="11.0.828" />
+        <PackageReference Include="Soenneker.Managers.Base" Version="11.0.830" />
     </ItemGroup>
     <ItemGroup>
-        <PackageReference Include="Soenneker.Entities.Entity" Version="11.0.719" />
+        <PackageReference Include="Soenneker.Entities.Entity" Version="11.0.720" />
     </ItemGroup>
 </Project>
